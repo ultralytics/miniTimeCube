@@ -209,7 +209,7 @@ function pushbutton1_Callback(hObject, eventdata, h) %RESET
 rng(1); cla; clc
 
 %PASS ALL HANDLES TO WORKSPACE
-assignin('base','hgui',h); evalin('base','handles.GUI=hgui; clear hgui;')
+assignin('base','hgui',h); evalin('base','handles.GUI=hgui; clear hgui;') % codespell:ignore assignin
 evalin('base','nViewInit')
 updateVars(h)
 setDt(h)
