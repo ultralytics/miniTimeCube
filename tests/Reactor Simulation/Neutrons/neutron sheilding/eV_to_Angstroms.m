@@ -3,7 +3,7 @@
 %Function for calculating the DeBroglie wavelength of a neutron of know Kinetic Energy 
 
 %for use in...http://www.ncnr.nist.gov/instruments/bt1/neutron.html in
-%determing the extinction of neutrons in a material
+%determining the extinction of neutrons in a material
 
 function [Debroglie_wl_Angstroms ] = eV_to_Angstroms(neutron_KE_eV)
 

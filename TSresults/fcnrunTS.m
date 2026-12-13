@@ -155,7 +155,7 @@ fprintf('Saving ''%s''\nin folder ''%s''...\n',filename,pathname)
 input.MTC.A.pedestals=[];  input.MTC.A.pedestalOutliers=[];  input.MTC.A.x=[];  input.MTC.C=[];
 MC.FileName = filename;
 MC.date = date;
-s=whos('MC');
+s=whos('MC'); % codespell:ignore whos
 if s.bytes>1.9E9 % MC > 2 Gb
     save([pathname filename],'MC','tsv','input','-v7.3')
 else

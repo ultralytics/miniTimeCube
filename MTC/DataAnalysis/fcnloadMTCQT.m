@@ -22,7 +22,7 @@ if ~isfield(input,'MTC') || ~isfield(input.MTC,'rundir') || (exist('rundir','var
         if ~isfield(A,'E'); A.E=A.x(:,2);  A.unixTime=A.x(:,1);  A.events=fcnunique(A.E);  A.x=int16(A.x); end
 %         if A.loadTime>1
 %             mfname = [pathname filename '.mat'];
-%             fprintf('Saving ''.mat'' file... '); tic; b=whos('A'); b=b.bytes;  if b>2E9; save(mfname,'A','-v7.3'); else save(mfname,'A','-v6'); end; fprintf('Done (%.1fs).\n',toc); 
+%             fprintf('Saving ''.mat'' file... '); tic; b=whos('A'); b=b.bytes;  if b>2E9; save(mfname,'A','-v7.3'); else save(mfname,'A','-v6'); end; fprintf('Done (%.1fs).\n',toc); % codespell:ignore whos
 %         end %v7.3 required for files > 2Gb
     else %multiple files
         for fi=1:nf
@@ -33,7 +33,7 @@ if ~isfield(input,'MTC') || ~isfield(input.MTC,'rundir') || (exist('rundir','var
                 if ~isfield(A,'E'); A.E=A.x(:,2)+fi*1E6;  A.unixTime=A.x(:,1);  A.events=fcnunique(A.E);  A.x=int16(A.x); end
 %                 if A.loadTime>1
 %                     mfname = [pathname filename{fi} '.mat'];
-%                     fprintf('Saving ''.mat'' file... '); tic; b=whos('A'); b=b.bytes;  if b>2E9; save(mfname,'A','-v7.3'); else save(mfname,'A','-v6'); end; fprintf('Done (%.1fs).\n',toc);
+%                     fprintf('Saving ''.mat'' file... '); tic; b=whos('A'); b=b.bytes;  if b>2E9; save(mfname,'A','-v7.3'); else save(mfname,'A','-v6'); end; fprintf('Done (%.1fs).\n',toc); % codespell:ignore whos
 %                 end %v7.3 required for files > 2Gb
             end
             A.x(:,1)=fi;
